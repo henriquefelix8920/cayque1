@@ -171,8 +171,8 @@ export default function Testimonials() {
         <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-white/55 md:text-base">
           Na Comunidade dos Ritmos, você encontra um espaço para aprofundar os estilos, tirar dúvidas e seguir aprendendo com mais contexto.
         </p>
-        <a href="#curso" className="testimonial-course-link">
-          Conheça a Comunidade dos Ritmos <ArrowUpRight size={17} aria-hidden="true" />
+        <a href="#oferta" className="testimonial-course-link">
+          Ver oferta da Comunidade dos Ritmos <ArrowUpRight size={17} aria-hidden="true" />
         </a>
       </div>
     </section>
