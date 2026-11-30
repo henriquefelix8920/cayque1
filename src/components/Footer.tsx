@@ -1,7 +1,7 @@
 import { Guitar, Instagram, MessageCircle, ArrowUpRight } from 'lucide-react';
 
 const INSTAGRAM_URL = 'https://www.instagram.com/cayquegomess/';
-const WHATSAPP_URL = 'https://wa.me/5534996508397?text=' + encodeURIComponent('Oi, Cayque! Eu vim aqui a partir do seu site. Quero me tornar aluno da Comunidade dos Ritmos!');
+const WHATSAPP_URL = 'https://wa.me/5534996508397?text=' + encodeURIComponent('Oi, Henrique! Eu vim aqui a partir do seu site. Quero me tornar aluno da Comunidade dos Ritmos!');
 
 const footerLinks = [
   { label: 'Depoimentos', href: '#depoimentos' },
