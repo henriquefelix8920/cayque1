@@ -74,8 +74,8 @@ const Hero = () => {
         Aprenda forró, piseiro, arrocha e corinho de fogo na guitarra, com explicações detalhadas e atuais — junto de quem ensina música há mais de uma década.
       </p>
       <div className="mt-9 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
-        <a href="#ritmos" className="living-cta living-cta-primary group"><span className="living-cta-shine" aria-hidden="true" /><span className="relative z-10 flex items-center gap-2"><Users size={18} /> Conheça a comunidade</span></a>
-        <a href="#historia" className="ghost-cta">Conheça minha história <ArrowDown size={16} /></a>
+        <a href="#depoimentos" className="living-cta living-cta-primary group"><span className="living-cta-shine" aria-hidden="true" /><span className="relative z-10 flex items-center gap-2"><Users size={18} /> Ver depoimentos</span></a>
+        <a href="#oferta" className="ghost-cta">Fazer parte <ArrowDown size={16} /></a>
       </div>
       <div className="mt-9 flex flex-wrap gap-x-6 gap-y-2 text-xs uppercase tracking-[.16em] text-white/60"><span className="flex items-center gap-2"><Guitar size={14} className="text-violet-300" /> Para quem já toca guitarra</span><span>•</span><span>Aprendizado específico por estilo</span></div>
     </motion.div>
