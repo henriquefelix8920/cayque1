@@ -4,11 +4,8 @@ import { Menu, X, Guitar } from 'lucide-react';
 
 const navLinks = [
   { label: 'Início', href: '#inicio' },
-  { label: 'Minha história', href: '#historia' },
-  { label: 'Os ritmos', href: '#ritmos' },
-  { label: 'O curso', href: '#curso' },
-  { label: 'A comunidade', href: '#comunidade' },
   { label: 'Depoimentos', href: '#depoimentos' },
+  { label: 'Redes sociais', href: '#redes-sociais' },
 ];
 
 const Navigation = () => {
