@@ -1,13 +1,11 @@
 import { Guitar, Instagram, MessageCircle, ArrowUpRight } from 'lucide-react';
 
 const INSTAGRAM_URL = 'https://www.instagram.com/cayquegomess/';
-const WHATSAPP_URL = 'https://wa.me/5522981875611?text=' + encodeURIComponent('Oi, Cayque! Eu vim aqui a partir do seu site. Quero me tornar aluno da Comunidade dos Ritmos!');
+const WHATSAPP_URL = 'https://wa.me/5534996508397?text=' + encodeURIComponent('Oi, Cayque! Eu vim aqui a partir do seu site. Quero me tornar aluno da Comunidade dos Ritmos!');
 
 const footerLinks = [
-  { label: 'Minha história', href: '#historia' },
-  { label: 'Os ritmos', href: '#ritmos' },
-  { label: 'O que você recebe', href: '#curso' },
-  { label: 'A comunidade', href: '#comunidade' },
+  { label: 'Depoimentos', href: '#depoimentos' },
+  { label: 'Redes sociais', href: '#redes-sociais' },
   { label: 'Oferta', href: '#oferta' },
 ];
 
