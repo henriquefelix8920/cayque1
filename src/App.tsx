@@ -2,12 +2,7 @@ import { useEffect } from 'react';
 import { LazyMotion, domAnimation, m as motion, useScroll, useSpring } from 'framer-motion';
 import Navigation from './components/Navigation';
 import Hero from './components/Hero';
-import About from './components/About';
-import Method from './components/Method';
-import Course from './components/Course';
 import Testimonials from './components/Testimonials';
-import SocialPlatforms from './components/SocialPlatforms';
-import Gallery from './components/Gallery';
 import CreatorSocials from './components/CreatorSocials';
 import CTA from './components/CTA';
 import Footer from './components/Footer';
@@ -172,12 +167,7 @@ function App() {
       />
       <Navigation />
       <Hero />
-      <About />
-      <Method />
-      <Course />
       <Testimonials />
-      <SocialPlatforms />
-      <Gallery />
       <CreatorSocials />
       <CTA />
       <Footer />
